@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Учебный сайт Полины: знакомство с веб-разработкой и первые проекты.">
-  <title>Полина — первые шаги в веб-разработке</title>
+  <meta name="description" content="Портфолио Полины Максименко: Python, машинное обучение, Data Science и NLP. RAG-приложение, классификация текстов и диалоговый бот.">
+  <title>Полина Максименко — Python, ML и NLP</title>
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
@@ -20,42 +20,57 @@
   <main class="container">
     <section class="hero" id="about" aria-labelledby="hero-title">
       <div>
-        <p class="eyebrow">Личный учебный сайт / 01</p>
+        <p class="eyebrow">Полина Максименко / Портфолио</p>
         <h1 id="hero-title">Привет,<br>я Полина<span class="accent">.</span></h1>
-        <p class="intro">Учусь создавать сайты и превращать идеи в работающие веб-приложения. Здесь собираю первые проекты и наблюдаю за своим прогрессом.</p>
+        <p class="intro">Пишу на Python, изучаю машинное обучение и Data Science. Особенно интересуюсь NLP: как находить нужную информацию в документах, классифицировать тексты и создавать диалоговые системы.</p>
         <a class="button" href="#projects">Посмотреть проекты <span aria-hidden="true">↗</span></a>
       </div>
-      <aside class="note" aria-label="Сейчас изучаю">
-        <span class="note-number" aria-hidden="true">&lt;/&gt;</span>
-        <p class="eyebrow">Сейчас изучаю</p>
-        <h2>Как устроен веб</h2>
-        <p>От первой HTML-страницы до приложения с Python на сервере.</p>
-        <ul class="tags" aria-label="Технологии"><li>HTML</li><li>CSS</li><li>Python</li></ul>
+      <aside class="note" aria-label="Мои интересы">
+        <span class="note-number" aria-hidden="true">{ py }</span>
+        <p class="eyebrow">Мои интересы</p>
+        <h2>Данные, язык и код</h2>
+        <p>Мне интересно превращать текстовые данные в полезные инструменты и сравнивать, как одну задачу решают классический ML и языковые модели.</p>
+        <ul class="tags" aria-label="Направления интересов"><li>Python</li><li>Machine Learning</li><li>Data Science</li><li>NLP</li></ul>
       </aside>
     </section>
     <section class="projects" id="projects" aria-labelledby="projects-title">
-      <div class="section-heading"><h2 id="projects-title">Учебные проекты</h2><span>01 — 02</span></div>
-      <p class="section-intro">Два проекта первой практики. Статусы отражают текущий этап работы.</p>
+      <div class="section-heading"><h2 id="projects-title">Завершённые проекты</h2><span>01 — 03</span></div>
+      <p class="section-intro">Учебные работы по Python и языковым технологиям: от эксперимента с классификаторами до приложений с LLM.</p>
       <div class="project-grid">
         <article class="project-card">
-          <div class="card-top"><span class="project-number">01 / Frontend</span><span class="status">В работе</span></div>
-          <h3>Моя первая страница</h3>
-          <p>Адаптивная визитка на HTML и CSS. Следующие шаги — публикация на GitHub Pages и добавление JavaScript.</p>
-          <ul class="tags" aria-label="Технологии проекта"><li>HTML</li><li>CSS</li><li>GitHub Pages</li></ul>
+          <div class="card-top"><span class="project-number">01 / NLP · RAG</span><span class="status">Завершён</span></div>
+          <h3>Ответы по документам</h3>
+          <p>Веб-приложение извлекает текст из документов и изображений, находит релевантные фрагменты и формирует ответ на вопрос с помощью LLM.</p>
+          <p class="project-detail">OCR распознаёт текст, эмбеддинги RoSBERTa и FAISS обеспечивают семантический поиск, Flask связывает обработку документа с интерфейсом.</p>
+          <ul class="tags" aria-label="Технологии проекта Ответы по документам"><li>Python</li><li>Flask</li><li>FAISS</li><li>OCR</li><li>LLM</li></ul>
+          <p class="project-credit">Командный проект по курсу «Основы программирования», НИУ ВШЭ — Санкт-Петербург.</p>
+          <a class="project-link" href="https://github.com/polinamaximenko/hse-python-project">Исходники RAG-приложения <span aria-hidden="true">↗</span></a>
         </article>
         <article class="project-card">
-          <div class="card-top"><span class="project-number">02 / Python</span><span class="status planned">В планах</span></div>
-          <h3>Лабиринт с решением</h3>
-          <p>Приложение будет создавать случайные лабиринты и находить кратчайший путь. Интерфейс — Gradio, алгоритмы — Python.</p>
-          <ul class="tags" aria-label="Технологии проекта"><li>Python</li><li>Gradio</li><li>BFS / DFS</li></ul>
+          <div class="card-top"><span class="project-number">02 / ML · Data Science</span><span class="status">Завершён</span></div>
+          <h3>ML или LLM?</h3>
+          <p>Сравнение двух подходов к маршрутизации запросов банковского чат-бота: YandexGPT 5 Lite и TF-IDF с логистической регрессией.</p>
+          <p class="project-detail">Синтетический датасет из 96 сообщений и 8 категорий. В ноутбуке — сравнение качества, времени ответа и стоимости, анализ ошибок и предложение гибридной архитектуры.</p>
+          <ul class="tags" aria-label="Технологии проекта ML или LLM"><li>Python</li><li>TF-IDF</li><li>Logistic Regression</li><li>YandexGPT</li></ul>
+          <p class="project-credit">Учебный эксперимент по традиционному ML в RAG и мультиагентных системах.</p>
+          <a class="project-link" href="https://github.com/polinamaximenko/traditional_ml_in_mas_hw">Ноутбук и результаты <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="project-card">
+          <div class="card-top"><span class="project-number">03 / NLP · Chatbot</span><span class="status">Завершён</span></div>
+          <h3>Лев Сергеич</h3>
+          <p>ИИ-гадалка для ВКонтакте: диалоговый бот с характером, который отвечает в заданном образе с помощью языковой модели YankaGPT.</p>
+          <p class="project-detail">В коде реализованы подключение к локальному серверу LLM, сохранение истории диалога, команда сброса контекста и обработка длинных ответов.</p>
+          <ul class="tags" aria-label="Технологии проекта Лев Сергеич"><li>Python</li><li>VK API</li><li>YankaGPT</li><li>Prompt Engineering</li></ul>
+          <p class="project-credit">Командный проект с Алисой Лукьянчиковой, программа «Языковые технологии в бизнесе и образовании».</p>
+          <a class="project-link" href="https://github.com/polinamaximenko/levsergeich">Исходники бота <span aria-hidden="true">↗</span></a>
         </article>
       </div>
     </section>
     <section class="contacts" id="contacts" aria-labelledby="contacts-title">
-      <div><p class="eyebrow">Будем на связи</p><h2 id="contacts-title">Мой код — на GitHub.</h2><p>Здесь будут появляться учебные работы и новые проекты.</p></div>
+      <div><p class="eyebrow">Будем на связи</p><h2 id="contacts-title">Мой код — на GitHub.</h2><p>Репозитории, эксперименты и проекты по Python, ML и NLP.</p></div>
       <a class="button button-dark" href="https://github.com/polinamaximenko">@polinamaximenko <span aria-hidden="true">↗</span></a>
     </section>
   </main>
-  <footer class="footer container"><span>Полина / Учебное портфолио</span><span>Сделано с HTML и CSS · 2026</span></footer>
+  <footer class="footer container"><span>Полина Максименко / Python · ML · NLP</span><span>Сделано с HTML и CSS · 2026</span></footer>
 </body>
 </html>
