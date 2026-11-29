@@ -6,6 +6,7 @@
   <meta name="description" content="Портфолио Полины Максименко: Python, машинное обучение, Data Science и NLP. RAG-приложение, классификация текстов и диалоговый бот.">
   <title>Полина Максименко — Python, ML и NLP</title>
   <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
 </head>
 <body>
   <a class="skip-link" href="#about">Перейти к содержанию</a>
@@ -36,8 +37,22 @@
     <section class="projects" id="projects" aria-labelledby="projects-title">
       <div class="section-heading"><h2 id="projects-title">Завершённые проекты</h2><span>01 — 03</span></div>
       <p class="section-intro">Учебные работы по Python и языковым технологиям: от эксперимента с классификаторами до приложений с LLM.</p>
-      <div class="project-grid">
-        <article class="project-card">
+      <div class="project-controls" id="project-controls" hidden>
+        <div class="project-filters" role="group" aria-label="Фильтр проектов по направлению">
+          <button class="filter-button" type="button" data-filter="all" aria-pressed="true" aria-controls="project-grid">Все</button>
+          <button class="filter-button" type="button" data-filter="python" aria-pressed="false" aria-controls="project-grid">Python</button>
+          <button class="filter-button" type="button" data-filter="ml" aria-pressed="false" aria-controls="project-grid">ML</button>
+          <button class="filter-button" type="button" data-filter="nlp" aria-pressed="false" aria-controls="project-grid">NLP</button>
+        </div>
+        <label class="project-search" for="project-search">Поиск по проектам
+          <input id="project-search" type="search" placeholder="Например, Flask или бот" aria-controls="project-grid" maxlength="200">
+        </label>
+      </div>
+      <p class="project-count" id="project-count" role="status" hidden></p>
+      <p class="project-empty" id="project-empty" hidden>Подходящих проектов нет. Измените запрос или выберите другое направление.</p>
+      <noscript><p class="section-intro">Для поиска и фильтрации включите JavaScript. Все проекты доступны ниже.</p></noscript>
+      <div class="project-grid" id="project-grid">
+        <article class="project-card" data-categories="python nlp">
           <div class="card-top"><span class="project-number">01 / NLP · RAG</span><span class="status">Завершён</span></div>
           <h3>Ответы по документам</h3>
           <p>Веб-приложение извлекает текст из документов и изображений, находит релевантные фрагменты и формирует ответ на вопрос с помощью LLM.</p>
@@ -46,7 +61,7 @@
           <p class="project-credit">Командный проект по курсу «Основы программирования», НИУ ВШЭ — Санкт-Петербург.</p>
           <a class="project-link" href="https://github.com/polinamaximenko/hse-python-project">Исходники RAG-приложения <span aria-hidden="true">↗</span></a>
         </article>
-        <article class="project-card">
+        <article class="project-card" data-categories="python ml">
           <div class="card-top"><span class="project-number">02 / ML · Data Science</span><span class="status">Завершён</span></div>
           <h3>ML или LLM?</h3>
           <p>Сравнение двух подходов к маршрутизации запросов банковского чат-бота: YandexGPT 5 Lite и TF-IDF с логистической регрессией.</p>
@@ -55,7 +70,7 @@
           <p class="project-credit">Учебный эксперимент по традиционному ML в RAG и мультиагентных системах.</p>
           <a class="project-link" href="https://github.com/polinamaximenko/traditional_ml_in_mas_hw">Ноутбук и результаты <span aria-hidden="true">↗</span></a>
         </article>
-        <article class="project-card">
+        <article class="project-card" data-categories="python nlp">
           <div class="card-top"><span class="project-number">03 / NLP · Chatbot</span><span class="status">Завершён</span></div>
           <h3>Лев Сергеич</h3>
           <p>ИИ-гадалка для ВКонтакте: диалоговый бот с характером, который отвечает в заданном образе с помощью языковой модели YankaGPT.</p>
@@ -71,6 +86,6 @@
       <a class="button button-dark" href="https://github.com/polinamaximenko">@polinamaximenko <span aria-hidden="true">↗</span></a>
     </section>
   </main>
-  <footer class="footer container"><span>Полина Максименко / Python · ML · NLP</span><span>Сделано с HTML и CSS · 2026</span></footer>
+  <footer class="footer container"><span>Полина Максименко / Python · ML · NLP</span><span>HTML · CSS · JavaScript · 2026</span></footer>
 </body>
 </html>
